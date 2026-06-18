@@ -1,174 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Services — Eclipse Innovation & Development</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <title>Contact — Eclipse Innovation + Development</title>
+  <link rel="stylesheet" href="css/style.css"/>
 </head>
 <body>
 
-<!-- NAV -->
 <nav class="nav">
-  <div class="nav-logo">Eclipse <span>I&amp;D</span></div>
+  <a href="index.html" class="nav-logo"><img src="images/logo.jpg" alt="Eclipse Innovation + Development"/></a>
   <ul class="nav-links">
     <li><a href="index.html">Home</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="services.html" class="active">Services</a></li>
-    <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html" class="active nav-cta">Contact</a></li>
   </ul>
 </nav>
 
-<main class="page-content">
+<div class="page-hero">
+  <span class="eyebrow">Let's Connect</span>
+  <h1>Start Your Project</h1>
+  <p>Ready to turn your vision into reality? Tell us about your project and we'll be in touch within one business day.</p>
+</div>
 
-  <!-- PAGE HERO -->
-  <div class="page-hero">
-    <span class="eyebrow">How We Work</span>
-    <h1>Design-Build Process</h1>
-    <p>A proven six-phase approach developed over years in the design/build industry — built to deliver results while keeping your stress low.</p>
-  </div>
+<div class="section">
+  <div class="contact-wrap">
 
-  <!-- QUOTE -->
-  <div class="quote-banner">
-    <blockquote>"Our personalized design build process delivers success while reducing stress."</blockquote>
-    <cite>— David Sklar, Principal</cite>
-  </div>
-
-  <!-- INTRO -->
-  <section class="section">
-    <div style="max-width: 720px; margin: 0 auto; text-align: center;">
-      <span class="eyebrow">Our Philosophy</span>
-      <h2 style="font-size: 34px; margin-bottom: 20px;">The Keys to a Successful Project</h2>
-      <p style="color: var(--mid); font-size: 17px; margin-bottom: 16px;">At Eclipse I&amp;D, we believe that every successful project rests on three foundations: understanding the site, getting to know the client, and establishing clear goals to ensure expectations are met.</p>
-      <p style="color: var(--mid); font-size: 17px;">The intricate process of designing and building a home can be streamlined into six phases. Each phase builds on the last — and communication runs through all of them.</p>
+    <div class="form-shell">
+      <div class="form-top">
+        <h2>Get In Touch</h2>
+        <p>We'd love to hear about your project.</p>
+      </div>
+      <div class="form-fields">
+        <form action="#" method="POST">
+          <div class="f-row">
+            <div class="f-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" name="first_name" placeholder="First name" required/>
+            </div>
+            <div class="f-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="last_name" placeholder="Last name" required/>
+            </div>
+          </div>
+          <div class="f-row">
+            <div class="f-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required/>
+            </div>
+            <div class="f-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(843) 555-0100"/>
+            </div>
+          </div>
+          <div class="f-group">
+            <label for="project">Project Type</label>
+            <select id="project" name="project_type">
+              <option value="" disabled selected>Select a project type</option>
+              <option>New residential construction</option>
+              <option>Renovation / addition</option>
+              <option>Interior design</option>
+              <option>Commercial</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="f-group">
+            <label for="message">Tell Us About Your Project</label>
+            <textarea id="message" name="message" placeholder="Describe your vision, timeline, location, and any other details…" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
     </div>
-  </section>
 
-  <!-- SIX PHASES -->
-  <section class="section-full bg-cream">
-    <div class="section" style="padding-top: 0; padding-bottom: 0;">
-      <div class="section-header text-center" style="margin: 0 auto 60px;">
-        <span class="eyebrow">The Process</span>
-        <h2>Six Phases, One Seamless Experience</h2>
+    <div class="info-block">
+      <div>
+        <span class="eyebrow">What to Expect</span>
+        <h2 style="font-size: 24px; font-weight: 300; letter-spacing: 0.1em; text-transform: uppercase; color: var(--navy); margin-bottom: 12px;">We Respond Within One Business Day</h2>
+        <p style="font-size: 14px; color: var(--mid); line-height: 1.8;">Once we receive your message, a member of our team will reach out to schedule an initial consultation — a conversation to learn more about your vision and see if we're the right fit.</p>
       </div>
 
-      <!-- Phase 1 -->
-      <div style="display: grid; grid-template-columns: 160px 1fr; gap: 48px; margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--border); align-items: start;">
-        <div style="text-align: center;">
-          <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--navy); color: var(--gold); font-family: var(--font-display); font-size: 32px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px;">01</div>
-          <span style="font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--teal); font-weight: 700;">Phase One</span>
+      <div class="step-list">
+        <div class="step-row">
+          <div class="step-num">1</div>
+          <div>
+            <h5>Initial Consultation</h5>
+            <p>We learn about your project, site, and goals.</p>
+          </div>
         </div>
-        <div>
-          <h3 style="font-size: 28px; margin-bottom: 16px;">Communicate</h3>
-          <p style="color: var(--mid); font-size: 16px; margin-bottom: 14px;">The first phase is the most important and the basis for everything that follows. It is the foundation of our process and each subsequent phase. We listen to your needs, likes and dislikes, budgetary concerns, and descriptions of how you live.</p>
-          <p style="color: var(--mid); font-size: 16px; margin-bottom: 14px;">Developing relationships is key to a successful home project. Each client is unique and brings different needs, desires, and lifestyles to every homebuilding project. We get to know you and assist in developing a program to fit your budget and dreams while managing your expectations.</p>
-          <p style="color: var(--mid); font-size: 16px;">Communication continues throughout the entire process through regularly scheduled weekly or bi-weekly meetings.</p>
+        <div class="step-row">
+          <div class="step-num">2</div>
+          <div>
+            <h5>Proposal & Scope</h5>
+            <p>We outline a clear path forward and align on budget.</p>
+          </div>
         </div>
-      </div>
-
-      <!-- Phase 2 -->
-      <div style="display: grid; grid-template-columns: 160px 1fr; gap: 48px; margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--border); align-items: start;">
-        <div style="text-align: center;">
-          <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--navy); color: var(--gold); font-family: var(--font-display); font-size: 32px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px;">02</div>
-          <span style="font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--teal); font-weight: 700;">Phase Two</span>
-        </div>
-        <div>
-          <h3 style="font-size: 28px; margin-bottom: 16px;">Create</h3>
-          <p style="color: var(--mid); font-size: 16px; margin-bottom: 14px;">Eclipse partners with architectural firm SM7 Design to assemble your program into a unique solution tailored to your needs, budget, and site. This starts with a concept for your home that reflects your lifestyle.</p>
-          <p style="color: var(--mid); font-size: 16px;">The design is developed with the construction process in mind — it is the first true stage of the building process. If it does not work on paper, it will not work in the field.</p>
+        <div class="step-row">
+          <div class="step-num">3</div>
+          <div>
+            <h5>Design Begins</h5>
+            <p>Your project enters our proven six-phase process.</p>
+          </div>
         </div>
       </div>
 
-      <!-- Phase 3 -->
-      <div style="display: grid; grid-template-columns: 160px 1fr; gap: 48px; margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--border); align-items: start;">
-        <div style="text-align: center;">
-          <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--navy); color: var(--gold); font-family: var(--font-display); font-size: 32px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px;">03</div>
-          <span style="font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--teal); font-weight: 700;">Phase Three</span>
+      <div style="border-top: 2px solid var(--gold); padding-top: 28px; display: flex; flex-direction: column; gap: 20px;">
+        <div class="info-item">
+          <h4>Phone</h4>
+          <p><a href="tel:8430000000">(843) 000-0000</a></p>
         </div>
-        <div>
-          <h3 style="font-size: 28px; margin-bottom: 16px;">Cost</h3>
-          <p style="color: var(--mid); font-size: 16px; margin-bottom: 16px;">Transparent budgeting is central to our process. We work with you to establish a realistic financial framework from the start.</p>
-          <ul style="list-style: none; padding: 0;">
-            <li style="padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Establish an initial budget</li>
-            <li style="padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Prioritize allocation of funds across structure, size, and mechanicals</li>
-            <li style="padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Address fixtures and finishes — where costs can vary greatly</li>
-            <li style="padding: 10px 0; color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Identify alternative solutions while preserving key design elements</li>
-          </ul>
+        <div class="info-item">
+          <h4>Email</h4>
+          <p><a href="mailto:info@eclipseid.com">info@eclipseid.com</a></p>
+        </div>
+        <div class="info-item">
+          <h4>Location</h4>
+          <p>Bluffton, South Carolina</p>
         </div>
       </div>
-
-      <!-- Phase 4 -->
-      <div style="display: grid; grid-template-columns: 160px 1fr; gap: 48px; margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--border); align-items: start;">
-        <div style="text-align: center;">
-          <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--navy); color: var(--gold); font-family: var(--font-display); font-size: 32px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px;">04</div>
-          <span style="font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--teal); font-weight: 700;">Phase Four</span>
-        </div>
-        <div>
-          <h3 style="font-size: 28px; margin-bottom: 16px;">Collaborate</h3>
-          <p style="color: var(--mid); font-size: 16px; margin-bottom: 14px;">After a design is approved, we begin assembling all the pieces needed to make construction run smoothly. We meet with subcontractors and suppliers, lay out critical construction schedules, and coordinate key item procurement.</p>
-          <p style="color: var(--mid); font-size: 16px;">Our team guides you through all selections to determine the final cost prior to beginning construction. This saves time and minimizes change orders.</p>
-        </div>
-      </div>
-
-      <!-- Phase 5 -->
-      <div style="display: grid; grid-template-columns: 160px 1fr; gap: 48px; margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--border); align-items: start;">
-        <div style="text-align: center;">
-          <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--navy); color: var(--gold); font-family: var(--font-display); font-size: 32px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px;">05</div>
-          <span style="font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--teal); font-weight: 700;">Phase Five</span>
-        </div>
-        <div>
-          <h3 style="font-size: 28px; margin-bottom: 16px;">Construct</h3>
-          <p style="color: var(--mid); font-size: 16px; margin-bottom: 16px;">This is where everything comes to life. Our team maintains rigorous standards throughout every stage of construction.</p>
-          <ul style="list-style: none; padding: 0;">
-            <li style="padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Daily on-site supervision</li>
-            <li style="padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Weekly client communication and updates</li>
-            <li style="padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Multiple levels of quality control</li>
-            <li style="padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Ongoing cost tracking and budget updates</li>
-            <li style="padding: 10px 0; color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Project scheduling and coordination with suppliers and subcontractors</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Phase 6 -->
-      <div style="display: grid; grid-template-columns: 160px 1fr; gap: 48px; align-items: start;">
-        <div style="text-align: center;">
-          <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--navy); color: var(--gold); font-family: var(--font-display); font-size: 32px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px;">06</div>
-          <span style="font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--teal); font-weight: 700;">Phase Six</span>
-        </div>
-        <div>
-          <h3 style="font-size: 28px; margin-bottom: 16px;">Complete</h3>
-          <p style="color: var(--mid); font-size: 16px; margin-bottom: 16px;">We believe how you finish a project is just as important as how you begin. Our comprehensive close-out process includes:</p>
-          <ul style="list-style: none; padding: 0;">
-            <li style="padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Client walk-through and punch list</li>
-            <li style="padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Collection of lien releases and confirmation of final payments</li>
-            <li style="padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Delivery of owner's manual and warranty information</li>
-            <li style="padding: 10px 0; color: var(--mid); font-size: 15px; display: flex; align-items: center; gap: 10px;"><span style="color: var(--teal); font-size: 18px;">›</span> Orientation and instruction on home features and key contacts</li>
-          </ul>
-        </div>
-      </div>
-
     </div>
-  </section>
 
-  <!-- CTA -->
-  <section class="section-full bg-navy" style="text-align: center; padding: 80px 40px;">
-    <span class="eyebrow">Let's Get Started</span>
-    <h2 style="color: #fff; font-size: 38px; margin-bottom: 16px;">Ready to Begin Your Project?</h2>
-    <p style="color: rgba(255,255,255,0.65); max-width: 480px; margin: 0 auto 36px; font-size: 17px;">The first step is a conversation. Tell us about your vision and we'll walk you through the process.</p>
-    <a href="contact.html" class="btn-primary">Start the Conversation</a>
-  </section>
+  </div>
+</div>
 
-</main>
-
-<!-- FOOTER -->
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">
-      <div class="footer-logo">Eclipse <span>I&amp;D</span></div>
-      <p>Eclipse Innovation &amp; Development is a design-build firm serving the South Carolina Lowcountry. We design and build homes that are as functional as they are beautiful.</p>
+      <div class="footer-logo"><img src="images/logo.jpg" alt="Eclipse Innovation + Development"/></div>
+      <p>Eclipse Innovation + Development is a design-build firm serving the South Carolina Lowcountry.</p>
     </div>
     <div>
-      <h4>Pages</h4>
+      <h4>Navigation</h4>
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -181,12 +144,12 @@
       <ul>
         <li><a href="tel:8430000000">(843) 000-0000</a></li>
         <li><a href="mailto:info@eclipseid.com">info@eclipseid.com</a></li>
-        <li><a href="contact.html">Bluffton, SC</a></li>
+        <li><a>Bluffton, South Carolina</a></li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>&copy; 2025 Eclipse Innovation &amp; Development, LLC. All rights reserved.</span>
+    <span>&copy; 2025 Eclipse Innovation + Development, LLC. All rights reserved.</span>
     <span>Bluffton, South Carolina</span>
   </div>
 </footer>

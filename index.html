@@ -1,150 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Contact — Eclipse Innovation & Development</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <title>About — Eclipse Innovation + Development</title>
+  <link rel="stylesheet" href="css/style.css"/>
 </head>
 <body>
 
-<!-- NAV -->
 <nav class="nav">
-  <div class="nav-logo">Eclipse <span>I&amp;D</span></div>
+  <a href="index.html" class="nav-logo"><img src="images/logo.jpg" alt="Eclipse Innovation + Development"/></a>
   <ul class="nav-links">
     <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
+    <li><a href="about.html" class="active">About</a></li>
     <li><a href="services.html">Services</a></li>
-    <li><a href="contact.html" class="active nav-cta">Contact Us</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
   </ul>
 </nav>
 
-<main class="page-content">
+<div class="page-hero">
+  <span class="eyebrow">Our Team</span>
+  <h1>The Visionaries</h1>
+  <p>Architects, builders, and client advocates united by one belief — that great design should be personal, precise, and built to last.</p>
+</div>
 
-  <!-- PAGE HERO -->
-  <div class="page-hero">
-    <span class="eyebrow">Let's Connect</span>
-    <h1>Start Your Project</h1>
-    <p>Ready to turn your vision into reality? Tell us about your project and we'll be in touch within one business day.</p>
-  </div>
+<div class="section-full" style="background: #F2F3F7; padding: 80px 64px;">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <div class="team-grid">
 
-  <!-- CONTACT SECTION -->
-  <section class="section">
-    <div style="display: grid; grid-template-columns: 1fr 380px; gap: 64px; align-items: start;">
-
-      <!-- FORM -->
-      <div class="form-card">
-        <div class="form-header">
-          <h2>Get In Touch</h2>
-          <p>We'd love to hear about your project.</p>
-        </div>
-        <div class="form-body">
-          <form action="#" method="POST">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="fname">First Name</label>
-                <input type="text" id="fname" name="first_name" placeholder="First name" required />
-              </div>
-              <div class="form-group">
-                <label for="lname">Last Name</label>
-                <input type="text" id="lname" name="last_name" placeholder="Last name" required />
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" placeholder="you@example.com" required />
-              </div>
-              <div class="form-group">
-                <label for="phone">Phone Number</label>
-                <input type="tel" id="phone" name="phone" placeholder="(843) 555-0100" />
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="project">Project Type</label>
-              <select id="project" name="project_type">
-                <option value="" disabled selected>Select a project type</option>
-                <option value="new_construction">New residential construction</option>
-                <option value="renovation">Renovation / addition</option>
-                <option value="interior">Interior design</option>
-                <option value="commercial">Commercial</option>
-                <option value="other">Other</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="message">Tell Us About Your Project</label>
-              <textarea id="message" name="message" placeholder="Describe your vision, timeline, location, and any other details…" required></textarea>
-            </div>
-            <hr class="form-divider" />
-            <button type="submit" class="submit-btn">Send Message</button>
-          </form>
-          <div class="contact-strip">
-            <div class="contact-chip">
-              <span class="chip-label">Call us</span>
-              <span class="chip-value">(843) 000-0000</span>
-            </div>
-            <div class="contact-chip">
-              <span class="chip-label">Email us</span>
-              <span class="chip-value">info@eclipseid.com</span>
-            </div>
-            <div class="contact-chip">
-              <span class="chip-label">Located in</span>
-              <span class="chip-value">Bluffton, SC</span>
-            </div>
-          </div>
-        </div>
+      <div class="team-card">
+        <div class="team-avatar">DS</div>
+        <h3>David Sklar</h3>
+        <span class="team-role">Principal · Lead Designer</span>
+        <p>A graduate of the University of Tennessee's School of Architecture, David founded his own design/build firm in Maryland, where he built a reputation for crafting designs that are as efficient as they are distinctive. That foundation of hands-on experience now drives his work at Eclipse Innovation + Development.</p>
+        <p style="margin-top: 12px;">Recognized for his ability to seamlessly blend interior and exterior design into a unified vision, David transforms ordinary homes into livable works of art. He also serves as lead design professional at SM7 Design.</p>
       </div>
 
-      <!-- SIDEBAR -->
-      <div>
-        <span class="eyebrow">What to Expect</span>
-        <h2 style="font-size: 28px; margin-bottom: 20px;">We'll Respond Within One Business Day</h2>
-        <p style="color: var(--mid); font-size: 15px; margin-bottom: 32px; line-height: 1.75;">Once we receive your message, a member of our team will reach out to schedule an initial consultation — a no-pressure conversation to learn more about your vision and see if we're the right fit.</p>
+      <div class="team-card">
+        <div class="team-avatar">TM</div>
+        <h3>Thomas Michaels Jr.</h3>
+        <span class="team-role">Principal · Licensed Architect</span>
+        <p>Armed with an architectural degree from Kent State University, Thomas obtained a Residential Builder's License to bridge the gap between design and construction — following his projects from concept to completion, watching every drawing come to life in the field.</p>
+        <p style="margin-top: 12px;">That rare combination of design expertise and hands-on building experience brings a uniquely grounded perspective to Eclipse I+D. Thomas also serves as a licensed architect and principal at SM7 Design.</p>
+      </div>
 
-        <div style="display: flex; flex-direction: column; gap: 20px;">
-          <div style="display: flex; gap: 16px; align-items: flex-start;">
-            <div style="width: 40px; height: 40px; background: rgba(13,43,94,0.08); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-family: var(--font-display); color: var(--navy); font-size: 16px; font-weight: bold;">1</div>
-            <div>
-              <h4 style="font-size: 15px; margin-bottom: 4px;">Initial Consultation</h4>
-              <p style="font-size: 14px; color: var(--mid);">We learn about your project, site, and goals.</p>
-            </div>
-          </div>
-          <div style="display: flex; gap: 16px; align-items: flex-start;">
-            <div style="width: 40px; height: 40px; background: rgba(13,43,94,0.08); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-family: var(--font-display); color: var(--navy); font-size: 16px; font-weight: bold;">2</div>
-            <div>
-              <h4 style="font-size: 15px; margin-bottom: 4px;">Proposal & Scope</h4>
-              <p style="font-size: 14px; color: var(--mid);">We outline a path forward and align on budget.</p>
-            </div>
-          </div>
-          <div style="display: flex; gap: 16px; align-items: flex-start;">
-            <div style="width: 40px; height: 40px; background: rgba(13,43,94,0.08); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-family: var(--font-display); color: var(--navy); font-size: 16px; font-weight: bold;">3</div>
-            <div>
-              <h4 style="font-size: 15px; margin-bottom: 4px;">Design Begins</h4>
-              <p style="font-size: 14px; color: var(--mid);">Your project enters our six-phase process.</p>
-            </div>
-          </div>
-        </div>
+      <div class="team-card">
+        <div class="team-avatar">VS</div>
+        <h3>Vail Sklar</h3>
+        <span class="team-role">Construction Superintendent</span>
+        <p>Vail built his foundation the right way — learning the trade firsthand from his father before gaining broad field experience with several local residential contractors. He formalized that expertise with a degree in Construction Management from the Technical College of the Lowcountry.</p>
+        <p style="margin-top: 12px;">At Eclipse I+D, Vail brings fresh energy, sharp field instincts, and an unwavering commitment to quality as Construction Superintendent — ensuring every project is executed with precision and care.</p>
+      </div>
 
-        <div style="margin-top: 40px; padding: 24px; background: var(--cream); border-radius: var(--radius); border-left: 3px solid var(--gold);">
-          <p style="font-family: var(--font-display); font-size: 17px; color: var(--navy); line-height: 1.6; margin-bottom: 8px;">"Our personalized design build process delivers success while reducing stress."</p>
-          <cite style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal);">— David Sklar, Principal</cite>
-        </div>
+      <div class="team-card">
+        <div class="team-avatar">MC</div>
+        <h3>Michele Checchini</h3>
+        <span class="team-role">Office Coordinator · Client Experience Manager</span>
+        <p>Michele serves as the heartbeat of the Eclipse I+D office — keeping daily operations running smoothly while ensuring every client feels heard, valued, and informed from first contact through project completion.</p>
+        <p style="margin-top: 12px;">She guides clients through the selection process, navigating finishes, fixtures, and materials while coordinating directly with showrooms on their behalf. Her dedication to clear communication ensures the Eclipse I+D experience is as seamless as the spaces the team creates.</p>
       </div>
 
     </div>
-  </section>
+  </div>
+</div>
 
-</main>
+<div class="navy-band">
+  <blockquote>"Our personalized design build process delivers success while reducing stress."</blockquote>
+  <cite>— David Sklar, Principal</cite>
+</div>
 
-<!-- FOOTER -->
+<div class="dark-cta">
+  <span class="eyebrow">Work With Us</span>
+  <h2>Ready to Meet the Team?</h2>
+  <p>Reach out and let's talk about your project. We'd love to hear your vision.</p>
+  <a href="contact.html" class="btn btn-gold">Get In Touch</a>
+</div>
+
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">
-      <div class="footer-logo">Eclipse <span>I&amp;D</span></div>
-      <p>Eclipse Innovation &amp; Development is a design-build firm serving the South Carolina Lowcountry. We design and build homes that are as functional as they are beautiful.</p>
+      <div class="footer-logo"><img src="images/logo.jpg" alt="Eclipse Innovation + Development"/></div>
+      <p>Eclipse Innovation + Development is a design-build firm serving the South Carolina Lowcountry.</p>
     </div>
     <div>
-      <h4>Pages</h4>
+      <h4>Navigation</h4>
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -157,12 +96,12 @@
       <ul>
         <li><a href="tel:8430000000">(843) 000-0000</a></li>
         <li><a href="mailto:info@eclipseid.com">info@eclipseid.com</a></li>
-        <li><a href="contact.html">Bluffton, SC</a></li>
+        <li><a>Bluffton, South Carolina</a></li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>&copy; 2025 Eclipse Innovation &amp; Development, LLC. All rights reserved.</span>
+    <span>&copy; 2025 Eclipse Innovation + Development, LLC. All rights reserved.</span>
     <span>Bluffton, South Carolina</span>
   </div>
 </footer>
